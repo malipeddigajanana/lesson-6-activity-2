@@ -1,27 +1,75 @@
 <!DOCTYPE html>
 <html>
-  <head>
+
+<head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width">
-    <title>replit</title>
-    <link href="style.css" rel="stylesheet" type="text/css" />
-  </head>
-  <body>
-	  <form>
-		  <fieldset>
-			  <!-- The fieldset tag is used to group related elements in a form and draws a box around them-->
-			  <legend>Personal Information:</legend>
-			  <label>Full name:</label>
-			  <!--placeholder attribute can be used to provide extra information about entry to be made-->
-			  <input type="text" id="fname" placeholder="Enter Name"><br><br>
-			  <label>Email:</label>
-			  <input type="text" id="email"><br><br>
-			  <label>Gender:</label><br>
-			  <input type="radio" id="gender" value="female">Female<br>
-			  <input type="radio" id="gender" value="male">Male<br><br>
-			  <label>Birthday:</label>
-			  <input type="date" id="birthday" name="birthday"><br><br>
-		  </fieldset>
-	  </form>
-  </body>
+    <title>User Details Form</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            padding: 20px;
+        }
+
+        fieldset {
+            width: 400px;
+            background-color: white;
+            border: 2px solid black;
+            padding: 20px;
+        }
+
+        legend {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 95%;
+            padding: 8px;
+        }
+
+        input[type="radio"] {
+            width: auto;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <form>
+
+        <fieldset>
+
+            <legend>Student Information</legend>
+
+            <label>Full Name:</label><br>
+            <input type="text" id="fullname" placeholder="Enter your full name"><br><br>
+
+            <label>Email Address:</label><br>
+            <input type="email" id="email" placeholder="Enter your email"><br><br>
+
+            <label>Gender:</label><br>
+
+            <input type="radio" id="male" name="gender" value="Male">
+            Male<br>
+
+            <input type="radio" id="female" name="gender" value="Female">
+            Female<br><br>
+
+            <label>Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob"><br><br>
+
+            <input type="submit" value="Submit">
+
+        </fieldset>
+
+    </form>
+
+</body>
+
 </html>
